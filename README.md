@@ -1,5 +1,7 @@
 # udi-label-checker-go
 
+[![ci](https://github.com/andrew-myers-collab/udi-label-checker-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/udi-label-checker-go/actions/workflows/ci.yml)
+
 A Go port of `udi-label-checker` (Rust). Same command names, options, rule IDs, messages, and exit codes,
 checked against golden files taken from the original.
 
