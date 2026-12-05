@@ -1,0 +1,7 @@
+/udi-label-checker-go
+/udicheck
+*.exe
+*.test
+*.out.tmp
+demo-output.txt
+.DS_Store

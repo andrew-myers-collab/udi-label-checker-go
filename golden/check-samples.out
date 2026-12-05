@@ -1,0 +1,15 @@
+DEMO-LBL-002: UDI004 error: GTIN 02000000000023 has check digit 3, expected 2
+DEMO-LBL-003: UDI005 error: AI (17) value '270230' is not a real YYMMDD date
+DEMO-LBL-004: UDI006 error: AI (10) 'DEMO-LOT-ABCDEFGH-004' has 21 characters, maximum 20 (GS1: 20, set 82)
+DEMO-LBL-005: UDI006 error: AI (10) 'DEMO-LOT#1005' has the bad character '#' (GS1: 20, set 82)
+DEMO-LBL-006: LBL001 error: printed_expiry '11/30/2028' is not a real YYYY-MM-DD date (21 CFR 801.18)
+DEMO-LBL-007: UDI008 error: 10 plain text 'DEMO-LOT-1007', payload 'DEMO-LOT-100721DEMO-SN-0007'; 21 in plain text only
+DEMO-LBL-008: LBL003 error: printed_lot is printed, but the UDI has no lot element (21 CFR 801.40(b))
+DEMO-LBL-009: UDI010 error: <FNC1> at payload position 42; only a leading <FNC1> is allowed
+DEMO-LBL-010: UDI011 warning: AI 01 is element 2 of 4, not the first
+DEMO-LBL-012: UDI012 error: 21 appears more than once
+DEMO-LBL-014: HIB001 error: check character is 'X', expected '+'
+DEMO-LBL-015: LBL002 error: printed_expiry 2028-12-31 differs from the encoded expiry 2028-11-30
+DEMO-LBL-017: ICB001 error: &,1 LOT '00000DEMOLOT00017' must be 18 characters A-Z/0-9
+DEMO-LBL-018: UDI005 error: => EXPIRY '028367' is not a real YYYJJJ date
+18 label(s), 13 error(s), 1 warning(s)

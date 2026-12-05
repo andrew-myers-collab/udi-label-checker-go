@@ -1,0 +1,44 @@
+[
+  {
+    "name": "check-samples",
+    "kind": "planted defects: 18 records, 13 errors, 1 warning",
+    "args": ["check", "--ref-year", "2026", "--allow-restricted", "golden/labels.lbl"],
+    "exit": 1,
+    "stdout": "check-samples.out"
+  },
+  {
+    "name": "parse-hibcc",
+    "kind": "clean HIBCC payload with $$3 date and /S serial",
+    "args": ["parse", "--aidc", "+A999DEMO10010/$$3281130DEMOLOT1001/SDEMOSN0001T"],
+    "exit": 0,
+    "stdout": "parse-hibcc.out"
+  },
+  {
+    "name": "parse-iccbba",
+    "kind": "edge: YYYJJJ day 334 of a leap year gives 2028-11-29",
+    "args": ["parse", "--aidc", "=/A9999DEMO10T0001=,000001=>028334&,1000000DEMOLOT00001"],
+    "exit": 0,
+    "stdout": "parse-iccbba.out"
+  },
+  {
+    "name": "aidc-gs1",
+    "kind": "clean GS1 plain text to payload",
+    "args": ["aidc", "(01)02000000000015(17)281130(10)DEMO-LOT-1001(21)DEMO-SN-0001"],
+    "exit": 0,
+    "stdout": "aidc-gs1.out"
+  },
+  {
+    "name": "hri-gs1",
+    "kind": "clean GS1 payload to plain text",
+    "args": ["hri", "]d201020000000000151728113010DEMO-LOT-1001<GS>21DEMO-SN-0001"],
+    "exit": 0,
+    "stdout": "hri-gs1.out"
+  },
+  {
+    "name": "demo",
+    "kind": "full demo output",
+    "args": ["demo"],
+    "exit": 0,
+    "stdout": "demo.out"
+  }
+]
